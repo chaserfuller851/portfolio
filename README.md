@@ -9,3 +9,8 @@ Personal portfolio website: https://chaserfuller851.github.io/portfolio/
 - Changed one of the attributes it gave me (data warehousing) because I do not feel skilled enough in it to defend it in an interview
 - Fixed a gramatical error in the description of my job experience section to make it sound better
 
+## Changes post Final Project
+
+- I added the Final project under the project section of my portfolio
+- I added skills such as Web Scraping and Tableau under the project section
+- I added the link to the 401 project repository to the portfolio page 
